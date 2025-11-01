@@ -1,4 +1,4 @@
-# 🎨 Thank You Card Generator
+# 🎨 Personalised Card Generator
 
 A modern, responsive web app that lets users **create personalized thank-you cards** using images from the **Unsplash API**.  
 Users can search or pick random photos, overlay their name and message, choose font styles and colors, and **download the card as a high-quality image**.
